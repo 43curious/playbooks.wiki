@@ -16,7 +16,7 @@ These where my main objectives to automate
 - Server and virtual machine deployment, since I run my home server and like to try Linux "distros".
 - Deployment of application using Github actions and general shortcuts.
 
-## System set-ups 
+## System set-up concept
 
 Using Ansible is probably the best thing you can do if you're using macOS or Linux. It can be done in Windows as well but it's much more difficult than using a Powershell script, which we will also look at. 
 
@@ -78,6 +78,8 @@ For Windows, Powershell scripts are the easiest and fastest. In my case, I don't
 ### Extra
 
 Up until now, I want this guide to be just an introduction. A sort of "mental schema" for you to get your mind into Ansible and the methods of automation. You can also look at bash scripts, Powertoys, Apple Shortcuts... the list goes on and on. I encourage you to get through my README file in the repository as well as the Ansible documentation from [RedHat](https://docs.ansible.com/) and [Jeff Geerling](https://ansible.jeffgeerling.com/). I will create guides explaining my macOS and Windows installs too. 
+
+## Getting into macOS and Windows
 
 ### maverick: macOS Automation
 
