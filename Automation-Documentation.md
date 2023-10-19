@@ -79,3 +79,52 @@ For Windows, Powershell scripts are the easiest and fastest. In my case, I don't
 
 Up until now, I want this guide to be just an introduction. A sort of "mental schema" for you to get your mind into Ansible and the methods of automation. You can also look at bash scripts, Powertoys, Apple Shortcuts... the list goes on and on. I encourage you to get through my README file in the repository as well as the Ansible documentation from [RedHat](https://docs.ansible.com/) and [Jeff Geerling](https://ansible.jeffgeerling.com/). I will create guides explaining my macOS and Windows installs too. 
 
+### maverick: macOS Automation
+
+This is an example of how to set up a macOS system according to my preferences. My main objectives, as I've mentioned, include:
+
+- Installing my desired programs using a package manager (Homebrew).
+- Configuring my development environment, which includes the terminal, IDE, and current projects.
+- Customizing my dock and system settings.
+
+For a step-by-step guide on how to set up this automation, please refer to the README file. However, let's discuss the project's structure.
+
+Due to potential conflicts with dependencies and extra programs and shells, I prefer to start by installing the package manager and then switch the shell to Oh My Zsh. Afterward, we can execute the playbook.
+
+The project is divided into various roles:
+
+- `packages`: Installs packages from Homebrew.
+- `app_store`: Installs App Store apps. To use this role, you must have the [MAS](https://formulae.brew.sh/formula/mas#default) package installed and be signed in to the App Store.
+- `development`: Clones the main repositories I'm currently working on.
+- `fonts`: Installs my favorite font, "JetBrains Mono."
+- `group_vars = dock`: Rearranges the dock by removing pinned apps and placing the ones I prefer in order.
+
+Here are some code snippets that demonstrate package installations:
+
+```yaml
+- name: Installing MAS 
+  community.general.homebrew:
+    name: mas
+    state: present    
+```
+
+```yaml
+- name: Installing Brave Browser
+  community.general.homebrew_cask:
+    name: brave-browser
+    state: present  
+```
+
+The main difference between these two is the `homebrew`/`homebrew_cask` modifier. The cask keyword is used when the app has a GUI, as opposed to a terminal or a service.
+
+```yaml
+- name: Installing DaVinci Resolve 
+  community.general.mas:
+    id: 571213070
+    state: present
+```
+
+The above block is used for installing apps from the App Store. It utilizes the community plugin from the MAS package installed with Homebrew. The main difference is that App Store apps have an id that provides a reference for MAS to download. It's a straightforward terminal app.
+
+If you need more information about reordering dock items, please check the vars.yml file. There, you can specify the location of the installed app and its position in the dock. In the same file, you'll find the default dock items for macOS Sonoma. Keep in mind that the items listed in the dockitems_remove variable are language-sensitive; you can use the language of your choice, such as "en" for 'Contacts' or "es" for 'Contactos'.
+
