@@ -8,7 +8,7 @@ Assuming we all know that automation is just making a machine do a certain task,
 
 To briefly answer the following questions here's a TL;DR
 1. Anything that is done more than once that takes a substancial amount of time. 
-2. Using Bash scripts, Powershell or, in some cases, Ansible 
+2. Using Bash scripts, Powershell or Ansible 
 3. Depends, but generally yes 
 
 These where my main concerns to automate 
