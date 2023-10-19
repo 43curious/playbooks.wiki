@@ -137,4 +137,8 @@ Instructions
 2. Go to the Microsoft Store and search for winget --> Download the App Installer app.
 3. Execute the script with right-click(note: the script also contains the download of to Linux ISOs, Fedora and NIX. Use CTRL + C to abort the process as shown in the install script)
 
+[Windows 11 Debloat Script from Raphire](https://github.com/Raphire/Win11Debloat)
+
 **STILL WORKING**
+
+
