@@ -1,7 +1,7 @@
 # Automation 
 I'm quite new to programming, but aside from actual communication and the needing to understand how computers work, the main focus that I had when I got in was making my job faster and more efficient. Automation is basically that. I started looking up different ways of doing it, here's all the things I learnt. 
 
-Assuming we all know that automation is just making a machine do a certain task, some different questions came up while doing all this. 
+Assuming we all know that automation is just making a machine do a certain task, some different questions came up while working on all this. 
 - What should I automate?
 - How do I automate it? 
 - Is it worth it? 
