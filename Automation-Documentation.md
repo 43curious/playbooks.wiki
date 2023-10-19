@@ -11,7 +11,7 @@ To briefly answer the following questions here's a TL;DR
 2. Using Bash scripts, Powershell or Ansible 
 3. Depends, but generally yes 
 
-These where my main concerns to automate 
+These where my main objectives to automate 
 - My Macbook Pro and Windows PC setups, since I like clean installing operating systems but without the hustle of backups .
 - Server and virtual machine deployment, since I run my home server and like to try Linux variants.
 - Deployment of application using Github actions and general shortcuts 
