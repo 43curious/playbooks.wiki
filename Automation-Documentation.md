@@ -128,3 +128,13 @@ The above block is used for installing apps from the App Store. It utilizes the 
 
 If you need more information about reordering dock items, please check the vars.yml file. There, you can specify the location of the installed app and its position in the dock. In the same file, you'll find the default dock items for macOS Sonoma. Keep in mind that the items listed in the dockitems_remove variable are language-sensitive; you can use the language of your choice, such as "en" for 'Contacts' or "es" for 'Contactos'.
 
+### hershel: windows automation setup 
+
+Windows is even easier to automate. As I wrote down in the README file the following instructions are this. 
+
+Instructions
+1. Update your system.
+2. Go to the Microsoft Store and search for winget --> Download the App Installer app.
+3. Execute the script with right-click(note: the script also contains the download of to Linux ISOs, Fedora and NIX. Use CTRL + C to abort the process as shown in the install script)
+
+**STILL WORKING**
