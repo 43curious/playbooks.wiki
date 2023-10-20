@@ -141,8 +141,7 @@ Instructions
 2. Go to the Microsoft Store and search for winget --> Download the App Installer app.
 3. Execute the script with right-click(note: the script also contains the download of two Linux ISOs, Fedora and NIX. Use CTRL + C to abort the process as shown in the install script)
 
-[Windows 11 Debloat Script from Raphire](https://github.com/Raphire/Win11Debloat)
+The script checks if winget is installed and the proceeds to install the programs I wanted. Drivers are also included here, which is great. You can also download extra programs through commands too. The posibilities are nearly limitless. 
 
-**STILL WORKING**
-
+Aside from the installation script that you can more or less replicate easily with ChatGPT and maybe reading some documentation, if you're really paranoid about Windows telemetry and data collection, I strongly recommend the [Windows Winutil,by Chris Titus](https://github.com/ChrisTitusTech/winutil). For desabling extra Windows useless stuff it's really combiniant and it's just one Powershell command away. You can also do everything from that services too, but now that I have my script already set up, I gravitate towards just a "one-command install" rather than a Chris Titus' work. Nevertheless, he's work is absolutely outstanding, not only the Winutil. Do yourself a favor and check all his content out.
 
