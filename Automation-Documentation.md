@@ -139,7 +139,7 @@ Windows is even easier to automate. As I wrote down in the README file the follo
 Instructions
 1. Update your system.
 2. Go to the Microsoft Store and search for winget --> Download the App Installer app.
-3. Execute the script with right-click(note: the script also contains the download of to Linux ISOs, Fedora and NIX. Use CTRL + C to abort the process as shown in the install script)
+3. Execute the script with right-click(note: the script also contains the download of two Linux ISOs, Fedora and NIX. Use CTRL + C to abort the process as shown in the install script)
 
 [Windows 11 Debloat Script from Raphire](https://github.com/Raphire/Win11Debloat)
 
