@@ -25,7 +25,7 @@ When setting up a new system, these are the main sections you should focus on.
 - Configuration files.
 - Current working projects.
 
-For **installing programs**, I'm a firm believer in the use of package managers. Every operating system has one or many and speeds up the process of installing programs so much more. No more .exe, .msi, .pkg, .dmg or .deb files. No extra trash. Easily updatable with a single command. Aside from updating your system this, should be your first task generally speaking. 
+For **installing programs**, I'm a firm believer in the use of package managers. Every operating system has one or many and speeds up the process of installing programs so much more. No more .exe, .msi, .pkg, .dmg or .deb files. No extra trash. Easily updatable with a single command. Aside from updating your system, this should be your first task generally speaking. 
 - Linux: apt, dnf, pacman
 - macOS: homebrew 
 - Windows: chocolatey or Winget
