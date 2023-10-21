@@ -30,9 +30,11 @@ For **installing programs**, I'm a firm believer in the use of package managers.
 - macOS: homebrew 
 - Windows: chocolatey or Winget
 
-For **configuration file**, you have a few options. Of course, you have the standard .Dotfiles approach. You can download and stow you .Dotfiles from GitHub. I found [this guide](https://www.jakewiesler.com/blog/managing-dotfiles) by Jack Wiesler that helps with this process tremendously. You might have some other config files that you want to keep but cannot install right away. I strongly encourage you to still have them in a GitHub repo. Not all system settings or config files can be automated, take into account what's possible and adapt to that.
+For **configuration file**, you have a few options. Of course, you have the standard .dotfiles approach. You can download and stow your .dotfiles from GitHub. I found [this guide](https://www.jakewiesler.com/blog/managing-dotfiles) by Jack Wiesler that helps with this process tremendously. You might have some other config files that you want to keep but cannot install right away. I strongly encourage you to still have them in a GitHub repository. Not all system settings or config files can be automated, take into account what's possible and adapt to that.
 
 Finally, I strongly advise you to follow a simple yet effective **organization system**. Notes, projects, photos or any type of file should be in its place. The easier you can make it, the better. Easily reproducible and scalable.
+
+### Ansible
 
 This is the tool that makes the most of it happen. It's based on Python an can be installed easily with `pip`. The main thing I want everyone to understand is the Ansible playbook structure. I'm by no means an expert, but I believe I've acquired some knowledge by practicing this. Nevertheless, take everything I say in this guide as a "hobbyist introduction" rather than a masterclass.  
 
@@ -61,15 +63,15 @@ my-ansible-project/
 
 - Config files: each project has a `ansible.cfg` file. These overwrites the main config file located in the `/etc/ansible` folder in your unix based system. Inside here, you specify the `defaults` parameter to add the roles and variable path. 
 
-- Inventory: this is a `. ini` file normally that specifies the IPs you are targeting, in simpler terms, the remote devices you want the playbook to be executed in. No use if you are using the playbook in the local host. But if you are targeting your server, for example, here is where you write that IP address, the ssh user and password and any extra information you might require.
+- Inventory: this is a `.ini` file normally, that specifies the IPs you are targeting. In simpler terms, the remote devices you want the playbook to be executed in. No use if you are using the playbook in the localhost. But if you are targeting your server, for example, here is where you write that IP address, the ssh user and password and any extra information you might require.
 
-- Playbooks: These are the programs you execute. You create one per role and the a main one for all roles to execute. It's just a set of instructions. They're all instructions sets written in yaml.
+- Playbooks: These are the "programs" or instruction sets you execute. You create one per role and the a main one for all roles to execute. They're all instructions sets written in yaml.
 
-- Roles: In essence, they're organized instruction pieces. Roles are just a way to manage your entire playbook without making a huge file. The main things are that you reference those roles in your installation playbook. 
+- Roles: In essence, they're organized instruction pieces. Roles are just a way to manage your entire playbook without making a huge file. The main thing is that you reference those roles in your `installation-playbook.yml`. 
 
-	- External roles: 3rd parties can also create roles and publish them in a place called [Ansible Galaxy] (https://galaxy.ansible.com/ui/). This is a community of people also use Ansible and like publish their automation for making other playbooks. To install these third party roles, Ansible needs a file called `requirements. yml`. Here, you write down the rules you need and install them. Read the Ansible manual for more information. 
+	- External roles: 3rd parties can also create roles and publish them in a place called [Ansible Galaxy] (https://galaxy.ansible.com/ui/). This is a community of people that also use Ansible and like to publish their automation for making other playbooks. To install these third party roles, Ansible needs a file called `requirements.yml`. Here, you write down the rules you need and install them. Read the Ansible manual for more information. 
 
-- Variables: inside this yaml file, you can write and reference as many variables as you need. These also is required for the third party roles you installed.
+- Variables: inside this yaml file, you can write and reference as many variables as you need. These also is required for the third party roles you've installed.
 
 In essence, you create a role for each task you want. You write that task inside the role and the you reference it in the  `installation_playbook.yml` file. You specify the **where** in the `inventory.ini` and reference the playbook setting in the `ansible.cfg`. 
 
@@ -77,7 +79,7 @@ In essence, you create a role for each task you want. You write that task inside
 
 For Windows, Powershell scripts are the easiest and fastest. In my case, I don't know how to write Powershell. I told ChatGPT, Reddit and Stack-Overflow to write the code. It worked, nearly first try. The great thing is that because of the Windows user-base, it's very likely that someone has made the script you wanted previously. Just make sure that [Winget is installed](https://learn.microsoft.com/es-es/windows/package-manager/winget/) or [chocolatey] (https://chocolatey.org/) on your system before proceeding. Look at [my install script](https://github.com/43hershel/playbooks/blob/main/hershel_windows/hershel-setup.ps1) that also has a command that checks if Winget is installed. I've heard that depending on Windows 10 or 11, one will work better than the other. Try them both, and see what works for you.
 
-### Extra
+### Extra
 
 Up until now, I want this guide to be just an introduction. A sort of "mental schema" for you to get your mind into Ansible and the methods of automation. You can also look at bash scripts, Powertoys, Apple Shortcuts... the list goes on and on. I encourage you to get through my README file in the repository as well as the Ansible documentation from [RedHat](https://docs.ansible.com/) and [Jeff Geerling](https://ansible.jeffgeerling.com/). I will create guides explaining my macOS and Windows installs too. 
 
@@ -130,7 +132,7 @@ The main difference between these two is the `homebrew`/`homebrew_cask` modifier
 
 The above block is used for installing apps from the App Store. It utilizes the community plugin from the MAS package installed with Homebrew. The main difference is that App Store apps have an id that provides a reference for MAS to download. It's a straightforward terminal app.
 
-If you need more information about reordering dock items, please check the vars.yml file. There, you can specify the location of the installed app and its position in the dock. In the same file, you'll find the default dock items for macOS Sonoma. Keep in mind that the items listed in the dockitems_remove variable are language-sensitive; you can use the language of your choice, such as "en" for 'Contacts' or "es" for 'Contactos'.
+If you need more information about reordering dock items, please check the vars.yml file. There, you can specify the location of the installed app and its position in the dock. In the same file, you'll find the default dock items for macOS Sonoma. Keep in mind that the items listed in the dockitems_remove variable are language-sensitive; you can use the language of your choice, such as "en" for 'Contacts' or "es" for 'Contactos'. Please refer to the Jeff Geerling guide for this role. He was the creator of it. 
 
 ### hershel: windows automation setup 
 
