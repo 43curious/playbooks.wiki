@@ -6,12 +6,12 @@ Assuming we all know that automation is just making a machine do a certain task,
 - How do I automate it? 
 - Is it worth it? 
 
-To briefly answer the following questions here's a TL;DR
+To briefly answer the following questions here's a TL;DR:
 1. Anything that is done more than once that takes a substantial amount of time. 
 2. Using Bash scripts, Powershell or Ansible.
 3. Depends, but generally yes.
 
-These were my main objectives to automate 
+These were my main objectives to automate:
 - My MacBook Pro and Windows PC setups, since I like clean installing operating systems but without the hustle of backups.
 - Server and virtual machine deployment, since I run my home server and like to try Linux "distros".
 - Deployment of application using Github actions and general shortcuts.
