@@ -77,7 +77,7 @@ In essence, you create a role for each task you want. You write that task inside
 
 ### Powershell
 
-For Windows, Powershell scripts are the easiest and fastest. In my case, I don't know how to write Powershell. I told ChatGPT, Reddit and Stack-Overflow to write the code. It worked, nearly first try. The great thing is that because of the Windows user-base, it's very likely that someone has made the script you wanted previously. Just make sure that [Winget is installed](https://learn.microsoft.com/es-es/windows/package-manager/winget/) or [chocolatey] (https://chocolatey.org/) on your system before proceeding. Look at [my install script](https://github.com/43hershel/playbooks/blob/main/hershel_windows/hershel-setup.ps1) that also has a command that checks if Winget is installed. I've heard that depending on Windows 10 or 11, one will work better than the other. Try them both, and see what works for you.
+For Windows, Powershell scripts are the easiest and fastest. In my case, I don't know how to write Powershell. I told ChatGPT, Reddit and Stack-Overflow to write the code. It worked, nearly first try. The great thing is that because of the Windows user-base, it's very likely that someone has made the script you wanted previously. Just make sure that [Winget is installed](https://learn.microsoft.com/es-es/windows/package-manager/winget/) or [chocolatey](https://chocolatey.org/) on your system before proceeding. Look at [my install script](https://github.com/43hershel/playbooks/blob/main/hershel_windows/hershel-setup.ps1) that also has a command that checks if Winget is installed. I've heard that depending on Windows 10 or 11, one will work better than the other. Try them both, and see what works for you.
 
 ### Extra
 
