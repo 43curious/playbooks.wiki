@@ -69,7 +69,7 @@ my-ansible-project/
 
 - Roles: In essence, they're organized instruction pieces. Roles are just a way to manage your entire playbook without making a huge file. The main thing is that you reference those roles in your `installation-playbook.yml`. 
 
-	- External roles: 3rd parties can also create roles and publish them in a place called [Ansible Galaxy(https://galaxy.ansible.com/ui/). This is a community of people that also use Ansible and like to publish their automation for making other playbooks. To install these third party roles, Ansible needs a file called `requirements.yml`. Here, you write down the rules you need and install them. Read the Ansible manual for more information. 
+	- External roles: 3rd parties can also create roles and publish them in a place called [Ansible Galaxy](https://galaxy.ansible.com/ui/) . This is a community of people that also use Ansible and like to publish their automation for making other playbooks. To install these third party roles, Ansible needs a file called `requirements.yml`. Here, you write down the rules you need and install them. Read the Ansible manual for more information. 
 
 - Variables: inside this yaml file, you can write and reference as many variables as you need. These also is required for the third party roles you've installed.
 
